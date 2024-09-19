@@ -18,3 +18,8 @@ pevious minutes approved
 
 # Votes
 -No votes in particular
+
+# Reports
+
+# Next meeting
+september 20th
