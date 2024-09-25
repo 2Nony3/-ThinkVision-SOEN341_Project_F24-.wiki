@@ -1,4 +1,4 @@
-# Emergancy Meeting
+# Emergency Meeting
 ThinkVision meeting briefly for repurpoisng and updates on progress
 
 ## Attendees
