@@ -4,13 +4,13 @@ Lab
 september 19th 2024, 4h15-5h55pm
 
 # Attendees
-Every member was present
+Nasib, Robin, Hugo, Anthony, Samuel
 
 # Call to order
-16h45
+The meeting was called to order by Nasib at 16h45
 
 # Approval of previous
-pevious minutes approved
+previous minutes approved
 
 # Agenda Items
 -We set up the repository, organisation, users story and started to breakdown the tasks for each members
