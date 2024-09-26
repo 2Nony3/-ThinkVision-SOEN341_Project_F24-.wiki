@@ -4,17 +4,17 @@ Library 4th floor
 September 25th 2024, 10:35-12:15pm
 
 # Attendees
-Every member was present
+Nasib, Hugo, Robin, Anthony, Ariel, Samuel
 
 # Call to order
-10:35
+The meeting was called to order at 10:35 by Hugo
 
 # Approval of previous
 previous minutes approved
 
 # Agenda Items
--We finalized the Sprint 1, organization
--general work and organization
+-Each member worked on their assigned tasks (database registration, login/sign up functionality)
+-organization of github repo
 
 # Votes
 -No votes in particular
