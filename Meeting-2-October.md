@@ -10,7 +10,7 @@ Nasib, Hugo, Robin, Anthony, Ariel, Samuel, Rafa
 The meeting was called to order at 10:15 by Rafa
 
 # Approval of minutes
-Minutes approval done 
+Minutes approval done by every member  
 
 # Agenda Items
 Separated tasks for each member (planning)
