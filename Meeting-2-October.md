@@ -3,6 +3,14 @@ soen341ThinkVision
 Library 4th floor
 October 2nd 2024, 10:15-12:00pm
 
+# Precise meeting history
+We chose Rafa as the "Scrum Master" and Anthony as the secretary.
+Rafa then organized the separation of user stories into tasks 
+The secretary took notes of all the assigned tasks
+The team understood their tasks and wrote their stories and task down
+The teak reviewed their minutes and confirmed their work to be done
+
+
 # Attendees
 Nasib, Hugo, Robin, Anthony, Ariel, Samuel, Rafa
 
