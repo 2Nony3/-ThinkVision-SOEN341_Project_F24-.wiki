@@ -11,7 +11,10 @@ Discussed about integration of different agile methodologies
 
 
 # Attendees
-Nasib, Hugo, Robin, Anthony, Ariel, Samuel, Rafa
+Nasib, Hugo, Robin, Anthony (last 30 minutes), Ariel, Samuel
+
+# Abscent
+Rafa
 
 # Call to order
 The meeting was called to order by the TA
@@ -20,9 +23,6 @@ The meeting was called to order by the TA
 Minutes approval done by every member  
 
 # Agenda Items
-Separated tasks for each member (planning) 
-Here’s a cleaner version of the information in a table format:
-
 
 | **Name**   | **Responsibilities**                                                                                          |
 |------------|---------------------------------------------------------------------------------------------------------------|
@@ -35,7 +35,7 @@ Here’s a cleaner version of the information in a table format:
 | **Samuel** | Front-end for student selection page, confirmation page after rating.                                           |
 
 # Votes
--Votes for new secretary (Anthony) and new Scrum Master (Rafa)  
+-Votes for temp secretary (Nasib) and temp Scrum Master (Samuel)  
 
 # Reports
 
