@@ -1,6 +1,6 @@
 # Heading
 soen341ThinkVision
-Library 4th floor
+Hall Building 8th floor
 October 10nd 2024, 4:14-5:55pm
 
 # Precise meeting history
