@@ -2,7 +2,7 @@
 soen341ThinkVision
 
 Library Building 4th floor
-October 10nd 2024, 10:15-1:00pm
+October 23nd 2024, 10:15-1:00pm
 
 # Precise meeting history (meeting minutes)
 10:15 -> Waited for all the team to be ready on their OS
