@@ -1,5 +1,5 @@
-<details>
-<summary><h2>Meeting Minutes</h2></summary>
+<h2><details>
+<summary>Meeting Minutes</summary>
     <ul>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-24-September">September 24</a></li>
@@ -10,7 +10,7 @@
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-10-October">October 10</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-23-October">October 23</a></li>
     </ul>
-</details>
+</details></h2>
 <h2><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h2>
 
 <details>
