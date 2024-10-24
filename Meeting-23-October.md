@@ -23,6 +23,9 @@
   * Discuss front-end of evaluation page (Samuel review slider)
   * Question / Concerns
 
+# Call to order
+The meeting was called to order by the scrum master at 10:20am.
+
 # Precise meeting history
 
 10:15 -> Waited for all the team to be ready on their OS
@@ -46,9 +49,6 @@
 12:00 -> Confirmed what we're focusing on for Thu lab (integrating team assignment, team viewing, and eval page + CI pipeline + Acceptance Tests)
 
 12:05 -> End of meeting
-
-# Call to order
-The meeting was called to order by the scrum master 
 
 # Approval of minutes
 Minutes approval done by every member  
