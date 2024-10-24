@@ -23,7 +23,7 @@
   * Discuss front-end of evaluation page (Samuel review slider)
   * Question / Concerns
 
-# Precise meeting history (meeting minutes)
+# Precise meeting history
 
 10:15 -> Waited for all the team to be ready on their OS
 
