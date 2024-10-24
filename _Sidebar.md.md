@@ -13,11 +13,11 @@
 </details></h2>
 <h2><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h2>
 
-<details>
-<summary><h2>App Dev Flow Diagram</h2></summary>
+<h2><details>
+<summary>App Dev Flow Diagram</summary>
 <ul>
       <li><a href="https://github.com/user-attachments/files/17494151/S341_Project_App_Flow.pdf">As of October 22</a></li>
       <li><a href="https://github.com/user-attachments/files/17500553/S341_AppFlow_Oct23.pdf">As of October 23</a></li>
  </ul>
-</details>
+</details></h2>
 
