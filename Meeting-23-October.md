@@ -1,23 +1,51 @@
-# Heading
-soen341ThinkVision
+### LOCATION : Library Building 4th floor
 
-Library Building 4th floor
-October 23nd 2024, 10:15-1:00pm
+### DATE : October 23nd 2024, 10:15-1:00pm
 
-# Precise meeting history (meeting minutes)
-10:15 -> Waited for all the team to be ready on their OS
-10:30 -> Rafa showed us the current main branch with the functionalities done and to be done (showcased an diagram with visualization), Samuel showed his front end  
-10:45 -> We started working on our part
-11:00 ->
-
-
-
+### ABSENTEES: --
 
 # Attendees
-Nasib, Hugo, Robin, Anthony , Ariel, Samuel, Rafa
+  * Nasib
+  * Hugo
+  * Robin
+  * Anthony 
+  * Ariel
+  * Samuel
+  * Rafa
 
-# Abscent
+# Agenda
 
+  * Set new secretary and scrum master
+  * Progress so far, check state of app
+  * Discuss database design
+  * Next steps, deliverables for Sunday and Prep for Sprint 3
+  * Check on Team Viewing feature
+  * Discuss front-end of evaluation page (Samuel review slider)
+  * Question / Concerns
+
+# Precise meeting history (meeting minutes)
+
+10:15 -> Waited for all the team to be ready on their OS
+
+10:30 -> Rafa showed us the current main branch with the functionalities done and to be done (showcased an diagram with visualization)
+
+10:45 -> Samuel showed his front end, sliders for the evaluation page, we discussed different options
+
+11:00 -> We discussed the next steps, what to focus on for Sunday and what to assign to Sprint 3
+
+11:15 -> We started working on our individual parts
+
+11:30 -> Ariel finalizing Team Viewing with new database design
+
+11:30 -> Rafa & Anthony set up Anthony's local environment so he had work on the evaluation page
+
+11:30 -> Samuel worked more on front end of the evaluation page
+
+11:50 -> Discussion on how to learn more on backend development, useful resources and videos
+
+12:00 -> Confirmed what we're focusing on for Thu lab (integrating team assignment, team viewing, and eval page + CI pipeline + Acceptance Tests)
+
+12:05 -> End of meeting
 
 # Call to order
 The meeting was called to order by the scrum master 
