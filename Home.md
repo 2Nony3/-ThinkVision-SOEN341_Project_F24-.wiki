@@ -1,1 +1,1 @@
-Welcome to the -ThinkVision-SOEN341_Project_F24- wiki!
+Welcome to the Team -ThinkVision- wiki!
