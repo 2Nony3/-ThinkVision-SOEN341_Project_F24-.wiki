@@ -13,5 +13,5 @@
     </ul>
   </nav>
 </details>
-<details>
-<summary><h3><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h3></summary></details>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h3>
