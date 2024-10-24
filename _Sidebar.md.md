@@ -3,7 +3,6 @@
 
 <details>
 <summary><h3>Meeting Minutes</h3></summary>
-<nav>
     <ul>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-24-September">September 24</a></li>
@@ -14,6 +13,14 @@
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-10-October">October 10</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-23-October">October 23</a></li>
     </ul>
-  </nav>
-</details><h3><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h3>
+</details>
+<h3><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h3>
+
+<details>
+<summary><h3>App Dev Flow Diagram</h3></summary>
+<ul>
+      <li><a href="https://github.com/user-attachments/files/17494151/S341_Project_App_Flow.pdf">As of October 22</a></li>
+      <li><a href="https://github.com/user-attachments/files/17500553/S341_AppFlow_Oct23.pdf">As of October 23</a></li>
+ </ul>
+</details>
 
