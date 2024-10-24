@@ -66,7 +66,9 @@ Minutes approval done by every member
 | **Samuel** | Front-end for student selection page, confirmation page after rating.                                           |
 
 # Votes
--Votes for secretary (Nasib) and temp Scrum Master (Samuel)  
+
+  - Votes for secretary : Anthony 
+  - New scrum master : Nasib  
 
 # Reports
 
