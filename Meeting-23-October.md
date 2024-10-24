@@ -14,10 +14,10 @@ October 23nd 2024, 10:15-1:00pm
 
 
 # Attendees
-Nasib, Hugo, Robin, Anthony , Ariel, Samuel
+Nasib, Hugo, Robin, Anthony , Ariel, Samuel, Rafa
 
 # Abscent
-Rafa
+
 
 # Call to order
 The meeting was called to order by the scrum master 
