@@ -1,5 +1,5 @@
 <details>
-<summary>Meeting Minutes</summary>
+<summary><h4>Meeting Minutes</h4></summary>
     <ul>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-24-September">September 24</a></li>
@@ -11,7 +11,7 @@
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-23-October">October 23</a></li>
     </ul>
 </details>
-<a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a>
+<h4><a href="https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168">Work Log</a></h4>
 
 <details>
 <summary><h3>App Dev Flow Diagram</h3></summary>
