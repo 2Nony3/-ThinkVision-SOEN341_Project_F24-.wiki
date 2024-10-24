@@ -11,3 +11,5 @@
 # App Dev Flow Diagram
   * ### [As of October 22](https://github.com/user-attachments/files/17494151/S341_Project_App_Flow.pdf)
   * ### [As of October 23](https://github.com/user-attachments/files/17500553/S341_AppFlow_Oct23.pdf)
+  * ### [As of October 24](https://github.com/user-attachments/files/17512350/S341.App.Flow.Oct.24.pdf)
+
