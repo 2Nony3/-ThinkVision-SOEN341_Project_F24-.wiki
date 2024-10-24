@@ -1,6 +1,17 @@
 <details>
 <summary><h3>Meeting Minutes</h3></summary>
 <nav>
+
+<tr>
+    <th><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></th>
+</tr>
+<tr>
+    <th><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></th>
+</tr>
+<tr>
+    <th><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></th>
+</tr>
+
     <ul>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-24-September">September 24</a></li>
