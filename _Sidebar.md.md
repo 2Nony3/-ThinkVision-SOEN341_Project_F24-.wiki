@@ -1,5 +1,5 @@
 <h2><details>
-<summary>Meeting Minutes</summary>
+<summary><a>Meeting Minutes</a></summary>
     <ul>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-19-September">September 19</a></li>
       <li><a href="https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-24-September">September 24</a></li>
