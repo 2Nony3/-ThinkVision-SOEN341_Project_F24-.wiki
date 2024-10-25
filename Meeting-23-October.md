@@ -53,7 +53,7 @@ The meeting was called to order by the scrum master at 10:20am.
 # Approval of minutes
 Minutes approval done by every member  
 
-# Agenda Items
+# Task Delegation
 
 | **Name**   | **Responsibilities**                                                                                          |
 |------------|---------------------------------------------------------------------------------------------------------------|
