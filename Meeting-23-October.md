@@ -40,7 +40,7 @@ The meeting was called to order by the scrum master at 10:20am.
 
 11:30 -> Ariel finalizing Team Viewing with new database design
 
-11:30 -> Rafa & Anthony set up Anthony's local environment so he had work on the evaluation page
+11:30 -> Rafa & Anthony set up Anthony's local environment so he could work on the evaluation page
 
 11:30 -> Samuel worked more on front end of the evaluation page
 
