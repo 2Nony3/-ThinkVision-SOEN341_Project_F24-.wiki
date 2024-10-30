@@ -7,7 +7,7 @@
   * ### [October 9](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-9-October)
   * ### [October 10](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-10-October)
   * ### [October 23](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-23-October)
-  * ### [October 30]((https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-30-October)
+  * ### [October 30](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-30-October)
 # [Work Log](https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168)
 # App Dev Flow Diagram
   * ### [As of October 22](https://github.com/user-attachments/files/17494151/S341_Project_App_Flow.pdf)
