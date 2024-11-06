@@ -8,6 +8,7 @@
   * ### [October 10](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-10-October)
   * ### [October 23](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-23-October)
   * ### [October 30](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-30-October)
+  * ### [November 6](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/November-4)
 # [Sprint Planning](https://docs.google.com/spreadsheets/d/1_ZLlaSCaApoEwUF7INXM4x-x5SeZpHZMiEWYfQI7uhc/edit?usp=sharing)
 # Work Logs
   * ## [Sprint 2](https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168)
