@@ -11,11 +11,12 @@
   * ### [November 6](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-November-6)
   * ### [November 13](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-November-13)
   * ### [November 20](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Meeting-November-20)
-# [Sprint Planning](https://docs.google.com/spreadsheets/d/1_ZLlaSCaApoEwUF7INXM4x-x5SeZpHZMiEWYfQI7uhc/edit?usp=sharing)
 # Work Logs
-  * ## [Sprint 2](https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168)
-  * ## [Sprint 3](https://docs.google.com/spreadsheets/d/1VrfPElaQIT4FI1EXPBWWNL6o_cjhh0gtcjYoYr8uQoo/edit?usp=sharing)
-  * ## [Sprint 4](https://docs.google.com/spreadsheets/d/18D0KAspmgNsV5leGELpxWewLrKIgytuYON1fXOOpVqk/edit?usp=sharing)
+  * ### [Sprint 2](https://docs.google.com/spreadsheets/d/1QIQyIIBVHsBFqV364ikITMc_MRIcBYtl7rNQy5IsG4E/edit?gid=248340168#gid=248340168)
+  * ### [Sprint 3](https://docs.google.com/spreadsheets/d/1VrfPElaQIT4FI1EXPBWWNL6o_cjhh0gtcjYoYr8uQoo/edit?usp=sharing)
+  * ### [Sprint 4](https://docs.google.com/spreadsheets/d/18D0KAspmgNsV5leGELpxWewLrKIgytuYON1fXOOpVqk/edit?usp=sharing)
+# [Code Standard](https://github.com/soen341ThinkVision/-ThinkVision-SOEN341_Project_F24-/wiki/Code-Standards)
+# [Sprint Planning](https://docs.google.com/spreadsheets/d/1_ZLlaSCaApoEwUF7INXM4x-x5SeZpHZMiEWYfQI7uhc/edit?usp=sharing)
 # App Dev Flow Diagram
   * ### [As of October 22](https://github.com/user-attachments/files/17494151/S341_Project_App_Flow.pdf)
   * ### [As of October 23](https://github.com/user-attachments/files/17500553/S341_AppFlow_Oct23.pdf)
